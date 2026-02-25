@@ -2,7 +2,7 @@
 
 NoteFlow is a premium, full-featured notes management application built with **React 19**, **Vite 7**, and **TailwindCSS v4**. It features a modern dark-mode aesthetic with glassmorphism effects, intuitive organization tools, and seamless data persistence via `localStorage`.
 
-![NoteFlow Dashboard](file:///C:/Users/tushh/.gemini/antigravity/brain/699e02ce-3694-43f3-9107-b2a0a41697b1/final_app_state_1772058751905.png)
+
 
 ## ✨ Key Features
 
@@ -58,12 +58,4 @@ NoteFlow is a premium, full-featured notes management application built with **R
    npm run build
    ```
 
-## 📸 Screenshots
 
-### Capture Thoughts Mode
-![NoteModal](file:///C:/Users/tushh/.gemini/antigravity/brain/699e02ce-3694-43f3-9107-b2a0a41697b1/media__1772057655150.png)
-
-### Efficient Search & Filter
-![Header and Tags](file:///C:/Users/tushh/.gemini/antigravity/brain/699e02ce-3694-43f3-9107-b2a0a41697b1/media__1772057895034.png)
-
-.
